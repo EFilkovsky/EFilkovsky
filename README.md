@@ -11,7 +11,7 @@ I work in IT support and systems administration, and I make films. I like buildi
 
 **Film and video production**
 - Producing, directing, shooting, and editing (including the 2013 horror short *Black Friday*)
-- Photography and AI-assisted image work
+- Photography
 
 ## What I'm building
 
